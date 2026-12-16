@@ -35,10 +35,10 @@ catalogs:
       version: 0.10.0
     '@statewalker/webrun-files-mem':
       specifier: ^0.12.0
-      version: 0.12.0
+      version: 0.12.1
     '@statewalker/webrun-files-rpc':
       specifier: ^0.3.0
-      version: 0.3.0
+      version: 0.3.1
     '@types/node':
       specifier: ^26.6.4
       version: 26.6.4
@@ -710,10 +710,10 @@ importers:
         version: 2.5.15
       '@statewalker/webrun-files-mem':
         specifier: 'catalog:'
-        version: 0.12.0
+        version: 0.12.1
       '@statewalker/webrun-files-rpc':
         specifier: 'catalog:'
-        version: 0.3.0
+        version: 0.3.1
       '@statewalker/webrun-msgpack':
         specifier: workspace:^
         version: link:../webrun-msgpack
@@ -1374,14 +1374,14 @@ packages:
     resolution: {integrity: sha512-KV321z5m/0nuAg83W1dPLy85HpHDk7Sdi4fJbwvacWsEhAh+rZUW4ZfGcXmUIvjZg4ss2bcwNlRhJ7GBEUG08w==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  '@statewalker/webrun-files-mem@0.12.0':
-    resolution: {integrity: sha512-q8UZAUs3YIvJDPkYKHFvOhBTas0IKP41SJKDVQwxJbmcGrMyH2AbNRltX086VfA6PhO5TXoQW/UQNAEhUOGGUA==}
+  '@statewalker/webrun-files-mem@0.12.1':
+    resolution: {integrity: sha512-LX7Byo1Hosaxsq1ReN009um60YmiwpDK3lWZGHUwOL6fA3yFGDXFZD6x0rvpkJ+lVXSGtQdABgrMGNKl3PLirA==}
 
-  '@statewalker/webrun-files-rpc@0.3.0':
-    resolution: {integrity: sha512-t4/kfztc8eVU6A7RiiLvc8Ip1nlXYAHqfqmEKcnEarUGNNT97TQaDfOfzNyOga0CiKdXtKxAnFWx468LBaIzYA==}
+  '@statewalker/webrun-files-rpc@0.3.1':
+    resolution: {integrity: sha512-TT/edKrVvcUcnP4Q75XVBYfRaWy5sY8fT99UcQ9XCM798eeP1D03BKTwuYxQvnL6WjhjBtveeqQmESQ6RPzJTA==}
 
-  '@statewalker/webrun-files@0.12.0':
-    resolution: {integrity: sha512-8Ygw0JjouDAJ2nNXx8plZkZQ/Pesfdmdtrsyi97sArvjAmzyZ4xZ2e3eyqXEt4MUlc6oG4Q7bVnOvzzQpVWMaA==}
+  '@statewalker/webrun-files@0.12.1':
+    resolution: {integrity: sha512-jkAoRQe51GoaqM/kPD80b1khWeAKbIbaqS8Q5f7jhQxKd6QZg3dCIyGKes7BphvRYb2re0bDbbelHl8i2s59Fw==}
 
   '@statewalker/webrun-rpc@0.10.2':
     resolution: {integrity: sha512-li7QgZ7mA8XDuGnqI5wRKBy1Z5MUXB0PhjPZo9PE8azQzlZBMfX6N9BcTY3laV82O2EDcbpAVyynrHMh3m21BQ==}
@@ -4083,15 +4083,15 @@ snapshots:
 
   '@sindresorhus/fnv1a@3.1.0': {}
 
-  '@statewalker/webrun-files-mem@0.12.0':
+  '@statewalker/webrun-files-mem@0.12.1':
     dependencies:
-      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files': 0.12.1
 
-  '@statewalker/webrun-files-rpc@0.3.0':
+  '@statewalker/webrun-files-rpc@0.3.1':
     dependencies:
-      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files': 0.12.1
 
-  '@statewalker/webrun-files@0.12.0': {}
+  '@statewalker/webrun-files@0.12.1': {}
 
   '@statewalker/webrun-rpc@0.10.2':
     dependencies:
